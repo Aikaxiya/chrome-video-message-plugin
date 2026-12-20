@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>视频控制栏桥接</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="title">在哪些网站生效？</div>
+      <div class="sub">把网址粘进来就行，子域名会自动包含。</div>
+
+      <div id="chips" class="chips"></div>
+
+      <div class="row">
+        <input
+          id="input"
+          class="input"
+          type="text"
+          placeholder="例如 bilibili.com 或完整网址"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button id="add" class="btn">添加</button>
+      </div>
+
+      <div class="row2">
+        <button id="addCurrent" class="btn ghost">＋ 添加当前网站</button>
+        <button id="save" class="btn primary">保存</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "视频控制栏桥接",
+  "version": "1.0.1",
+  "description": "通用本地消息桥接：统一 JSON 协议（v/type/reqId/method/params），域名白名单 + 每域名方法开关，通过 ws://127.0.0.1:17890 与本地应用通信。",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "视频控制栏桥接 - 网站启用设置",
+    "default_popup": "options.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
